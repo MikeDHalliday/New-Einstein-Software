@@ -1,21 +1,12 @@
-Add YMPLay.com to a new disk image along with some .AY or .YM muaic files.
+Here you will find brand new Einstein software, created entirely by AI.
 
-**DigiDrums are not supported due to lack of ram and Z80 inabilities.**
+All written in Einstein z80 assembler.
 
-Run YMplay and from the menu select a music track.
-
-LHA compressed music (Amstrad CPC) will show in red so you know they are compressed and take longer to load and play.
-
-Multi track music shows the track list before playback and during playback you can use left and right arrows to select the track.
-
-Available keys are shown on screen.
-
-
-Tested on MAME but not real hardware, so there could be timing issues.
+Tested on MAME but not real hardware, so there could be many issues including timing and graphic/sound corruption.
 
 Check the main readme.md for contat details and let me know if you encounter any issues. Include screen shots if you can as they help me debug any issues.
 
-I hope you enjoy this new piece of software for the Einstein.
+I hope you enjoy these new pieces of software for the Einstein.
 
 Thanks
 Mike.
