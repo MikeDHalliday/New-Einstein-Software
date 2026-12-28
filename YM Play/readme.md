@@ -1,4 +1,4 @@
-Add YMPLay.com to a new disk image along with some .AY or .YM muaic files.
+Add YMPLay.com to a new disk image along with some .AY or .YM music files.
 
 **DigiDrums are not supported due to lack of ram and Z80 inabilities.**
 
